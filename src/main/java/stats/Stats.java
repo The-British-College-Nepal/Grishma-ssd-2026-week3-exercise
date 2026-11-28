@@ -2,7 +2,11 @@ package stats;
 
 import java.util.Arrays;
 
-
+/**
+ * Calculates statistical metrics from a dynamic collection of integer values.
+ *
+ * @author Grishma Adhikari
+ */
 public class Stats {
 
 
